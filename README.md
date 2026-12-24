@@ -20,7 +20,7 @@ I build tools that help people work with data. My SQL agent lets users ask quest
 
 </td>
 <td width="32%" align="center">
-<img width="350" src="./profile.webp" alt="Prakashraj R - AI Engineer" />
+<img width="350" src="profile.webp.png" alt="Prakashraj R - AI Engineer" />
 </td>
 </tr>
 </table>
